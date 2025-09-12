@@ -1,0 +1,16 @@
+=== Path1(from inner_sub) vs Path2(Union-U) ===
+日時: 2025-09-10T16:59:18.061511
+CITY_A: 野々市市, 石川県, 日本  SLUG_A: nonoichi
+CITY_B: 金沢市, 石川県, 日本  SLUG_B: kanazawa
+BUFFER_METERS: 1000
+TOL_M: 2.0  EPSG: 3857
+CLIP_TO_U: True
+
+一致数: 2180
+only_path1: 0
+only_path2: 4
+長さ差 平均[m]: 0.000
+長さ差 95%分位[m]: 0.000
+長さ差 最大[m]: 0.000
+
+出力ファイルは次のディレクトリに保存されています：./consistency_from_inner_sub_1000

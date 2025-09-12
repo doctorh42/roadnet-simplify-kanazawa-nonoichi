@@ -1,0 +1,20 @@
+=== 経路②：統合領域 U の一括処理（複数都市版） ===
+日時: 2025-09-10T16:58:32.459020
+PLACES:
+- 野々市市, 石川県, 日本
+- 金沢市, 石川県, 日本
+バッファ: 1000 m | EPSG: 3857
+フィルタ: ["highway"~"motorway|trunk|primary|secondary|tertiary"]
+simplify=True, retain_all=True
+
+outer ノード数:   1650, エッジ数:   4108
+U 内部ノード数:   1474, エッジ数:   3641
+U 簡略ノード数:   1469, 無向エッジ数:   2184
+
+出力ファイル：
+./union_U_path2\U_polygon.gpkg
+./union_U_path2\U_1000_outer_raw.gpkg
+./union_U_path2\U_1000_inner_sub.gpkg
+./union_U_path2\U_1000_inner_sub.graphml
+./union_U_path2\U_1000_inner_simple_dedup.gpkg
+./union_U_path2\U_1000_inner_simple_dedup.graphml

@@ -1,0 +1,34 @@
+=== 野々市市 主要道路 二重バッファ領域（C と A）取得・切り出し ===
+日時: 2025-09-10T16:58:18.489717
+行政区: 野々市市, 石川県, 日本
+バッファ: 1000 m (EPSG:3857)
+道路フィルタ: ["highway"~"motorway|trunk|primary|secondary|tertiary"]
+simplify: True, retain_all: True
+
+--- 統計（元データ） ---
+外側バッファ グラフ ノード:    374, エッジ:   1028
+内部サブグラフ (C) ノード:    164, エッジ:    433
+
+--- A 領域と接続 ---
+A 領域関連のエッジ（端点が A）:    595
+C–A 接続エッジ（個別保存）     :    125
+A–A エッジ（A 内部）            :    470
+
+--- 統計（C 内部：無向化＋重複削除後） ---
+処理前 無向端点ペア数(重複除去):    230
+処理後 ノード:    164, エッジ(端点ペア):    230
+
+--- 次数分布（無向, C 内部） ---
+次数= 1 :     26
+次数= 2 :     24
+次数= 3 :     70
+次数= 4 :     44
+
+--- 出力ファイル ---
+./nonoichi_text_dualbuffer_9.3_CA\nonoichi_1000_mtpst_outer_raw.graphml
+./nonoichi_text_dualbuffer_9.3_CA\nonoichi_1000_mtpst_inner_sub.graphml
+./nonoichi_text_dualbuffer_9.3_CA\nonoichi_1000_mtpst_outer_raw.gpkg
+./nonoichi_text_dualbuffer_9.3_CA\nonoichi_1000_mtpst_inner_sub.gpkg
+./nonoichi_text_dualbuffer_9.3_CA\nonoichi_1000_mtpst_zoneA.gpkg
+./nonoichi_text_dualbuffer_9.3_CA\nonoichi_1000_mtpst_inner_simple_dedup.gpkg
+./nonoichi_text_dualbuffer_9.3_CA\nonoichi_1000_mtpst_inner_simple_dedup.graphml

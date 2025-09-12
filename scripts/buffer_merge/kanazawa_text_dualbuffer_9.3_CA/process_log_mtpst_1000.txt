@@ -1,0 +1,36 @@
+=== 金沢市 主要道路 二重バッファ領域（C と A）取得・切り出し ===
+日時: 2025-09-10T16:57:35.529320
+行政区: 金沢市, 石川県, 日本
+バッファ: 1000 m (EPSG:3857)
+道路フィルタ: ["highway"~"motorway|trunk|primary|secondary|tertiary"]
+simplify: True, retain_all: True
+
+--- 統計（元データ） ---
+外側バッファ グラフ ノード:   1509, エッジ:   3694
+内部サブグラフ (C) ノード:   1302, エッジ:   3139
+
+--- A 領域と接続 ---
+A 領域関連のエッジ（端点が A）:    555
+C–A 接続エッジ（個別保存）     :    133
+A–A エッジ（A 内部）            :    422
+
+--- 統計（C 内部：無向化＋重複削除後） ---
+処理前 無向端点ペア数(重複除去):   1917
+処理後 ノード:   1302, エッジ(端点ペア):   1917
+
+--- 次数分布（無向, C 内部） ---
+次数= 1 :    213
+次数= 2 :     60
+次数= 3 :    629
+次数= 4 :    387
+次数= 5 :     12
+次数= 6 :      1
+
+--- 出力ファイル ---
+./kanazawa_text_dualbuffer_9.3_CA\kanazawa_1000_mtpst_outer_raw.graphml
+./kanazawa_text_dualbuffer_9.3_CA\kanazawa_1000_mtpst_inner_sub.graphml
+./kanazawa_text_dualbuffer_9.3_CA\kanazawa_1000_mtpst_outer_raw.gpkg
+./kanazawa_text_dualbuffer_9.3_CA\kanazawa_1000_mtpst_inner_sub.gpkg
+./kanazawa_text_dualbuffer_9.3_CA\kanazawa_1000_mtpst_zoneA.gpkg
+./kanazawa_text_dualbuffer_9.3_CA\kanazawa_1000_mtpst_inner_simple_dedup.gpkg
+./kanazawa_text_dualbuffer_9.3_CA\kanazawa_1000_mtpst_inner_simple_dedup.graphml
